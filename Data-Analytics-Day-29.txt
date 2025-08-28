@@ -1,0 +1,41 @@
+Topics + Explanations
+
+1)SQL Aggregations (SUM, AVG, COUNT, MAX, MIN)
+========================================
+These functions help summarize large datasets.
+Example: SELECT AVG(Salary) FROM Employees; → Gives the average salary.
+Real-world: Used in dashboards to calculate KPIs like average sales per region.
+
+
+2)Data Cleaning with Excel (Text-to-Columns, Remove Duplicates, Trim)
+================================================================
+Excel has simple but powerful cleaning tools.
+
+Example: Splitting "First Last" names into separate columns.
+========
+Real-world: Prepping raw survey or CRM exports before analysis.
+
+
+3)Python Matplotlib – Basic Data Visualization
+============================================
+Matplotlib is Python’s core charting library.
+
+Example: plt.plot(x, y) → creates a line chart.
+=========
+Real-world: Analysts use it for quick data exploration plots.
+
+
+4)Power BI – Calculated Columns vs. Measures
+==========================================
+Calculated Columns: Stored per row in the dataset.
+Measures: Calculated dynamically based on filters/context.
+
+Real-world: Sales % growth calculation is usually a measure, not a stored column.
+
+
+5)Case Study – Customer Churn Dashboard
+=====================================
+Combining SQL queries + Excel cleaning + Python visualizations + Power BI dashboards.
+
+Real-world: Companies track churn to improve customer retention strategies.
+
